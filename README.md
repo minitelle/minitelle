@@ -1,8 +1,8 @@
 # minitelle
 
-**Product Director · Search, Content, Data Science & Artist Supply**
+**Product Director leading several product teams: Search, Content, Data Science & Artist Supply**
 
-I lead product teams across search and content, data science, and artist supply, with work that reaches into martech and data engineering: customer data, identity resolution, consent and analytics. Crossing that many fields means I like to understand how the data and tools underneath actually work.
+My work reaches into martech and data engineering too: customer data, identity resolution, consent and analytics. Crossing that many fields means I like to understand how the data and tools underneath actually work.
 
 I use GitHub in my free time to stay nimble and aware of where technology is going, not just during the 9-5. I have been learning and building with data since 2014, starting with R and statistics coursework (still in my repos).
 
