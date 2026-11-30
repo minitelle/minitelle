@@ -2,7 +2,7 @@
 
 **I lead several product teams: Data Engineering, Martech, Search-Content, Data Science & Artist Supply.**
 
-Across them I work on customer data, identity resolution, consent and analytics. Crossing that many fields means I like to understand how the data and tools underneath actually work.
+Across them I work on customer data and identity resolution: deterministic stitching of authenticated IDs and email into one customer identity, running in production on a warehouse-native stack (BigQuery, RudderStack Profiles, Terraform, CI/CD), with consent-aware audiences that merge live consent with historical denials and purchase history. Crossing that many fields means I like to understand how the data and tools underneath actually work.
 
 I use GitHub in my free time to stay nimble and aware of where technology is going, not just during the 9-5. I have been learning and building with data since 2014, starting with R and statistics coursework (still in my repos).
 
