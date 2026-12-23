@@ -1,12 +1,12 @@
 # minitelle
 
-**I lead several product teams: Data Engineering, Martech, Search-Content, Data Science & Artist Supply.**
+**By day, I lead a few product teams: Data Engineering, Martech, Search-Content, Data Science & Artist Supply.**
 
 Across them I lead search strategy and product-market fit, artist supply, and native apps, on top of the customer data and identity work underneath: deterministic stitching of authenticated IDs and email into one customer identity, running in production, with consent-aware audiences. Crossing that many fields means I like to understand how the data and tools underneath actually work.
 
 I use GitHub in my free time to stay nimble and aware of where technology is going, not just during the 9-5. I have been learning and building with data since 2014, starting with R and statistics coursework (still in my repos).
 
-## Projects
+## By night or when insomnia hits, I like mini Projects
 | Project | What it is |
 |---|---|
 | [global-holiday-calendar](https://github.com/minitelle/global-holiday-calendar) | Open dataset of public holidays (204 countries), commercial dates, elections and religious observances, 2025-2028. Parquet for DuckDB, BigQuery, Snowflake and dbt, with Australian fiscal-year labels. [Live demo](https://minitelle.github.io/global-holiday-calendar/demo/dashboard.html) |
